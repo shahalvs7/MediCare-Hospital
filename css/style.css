@@ -1,0 +1,523 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #eaf6ff;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-left: auto;
+    margin-right: 40px;
+}
+nav a{
+    text-decoration: none;
+    color: #222;
+}
+nav ul a:hover{
+    color: #005fa3;
+    transition: 0.3;
+}
+nav a:last-child{
+    background-color:#0077cc;
+    color: white;
+    padding:10px 18px ;
+    border-radius: 5px;
+     transition: background-color 0.3s;
+}
+nav a:last-child:hover{
+    background-color:#00cc4e;
+}
+  .hero {
+    text-align: center;
+    background: linear-gradient(135deg, #0077cc, #003b66);
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #eaf6ff;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+.hero a {
+    background-color: white;
+    color: #0077cc;
+    padding: 14px 30px;
+    border-radius: 6px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background-color: #e0f2ff;
+    transform: translateY(-3px);
+}
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 60px;
+    background-color: #f5faff;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    color: #003b66;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;;
+    font-size: 20px;
+    color: #475569;
+    line-height: 1.9;
+    letter-spacing: 0.3px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.about-text button {
+    background-color: #0077cc;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about-text button:hover {
+    background-color: #003b66;
+    transform: translateY(-3px);
+}
+.btn {
+    display: inline-block;
+    background-color: #0077cc;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #003b66;
+    transform: translateY(-3px);
+}
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 8px 20px rgba(0, 59, 102, 0.15);
+    display: block;
+}
+html{
+    scroll-behavior: smooth;
+}
+.doctors{
+    text-align: center;
+    padding: 60px 40px;
+}
+.doctors h2{
+    font-size: 32px;
+    color: #0077cc;
+    margin-bottom: 15px;
+}
+.doctors > p{
+    color: #555;
+    margin-bottom: 30px;
+
+}
+.doctors-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: stretch;
+}
+.doctor-card{
+    background-color: #f5faff;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    transition: 0.3s;
+    
+}
+.doctor-card img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    object-position: top center;
+    display: block;
+}
+.doctor-card h3{
+    font-size: 20px;
+    color: #0077cc;
+    margin-bottom: 7px;
+
+}
+.doctor-card p{
+    font-size: 15px;
+    color: #555;
+}
+.doctor-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.services{
+    text-align: center;
+    padding: 60px 40px;
+}
+.services h2{
+    color:#0077cc ;
+    margin-bottom: 15px;
+    font-size: 32px;
+
+}
+.services > p{
+    color: #555;
+    margin-bottom: 30px;
+}
+.services-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 30px;
+    gap: 30px;
+}
+.service-card{
+    background-color: #f5faff;
+    padding: 30px 20px;
+    border-radius:10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+.service-card h3{
+    color: #0077cc;
+    font-size: 20px;
+    margin-bottom:15px;
+}
+.service-card p{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.service-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.gallery{
+    text-align: center;
+    padding: 60px 40px;
+}
+.gallery h2{
+    font-size: 32px;
+    color: #0077cc;
+    margin-bottom: 15px;
+}
+.gallery > p{
+    color: #555;
+    margin-bottom: 30px;
+}
+.gallery-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+.gallery-item img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    transition: 0.3s;
+}
+.gallery-item img:hover{
+    transform: scale(1.05);
+}
+.appointment{
+    text-align: center;
+    padding: 60px 40px;
+    background-color: #f5faff;
+}
+.appointment h2{
+    font-size: 32px;
+    color:#0077cc;
+    margin-bottom: 15px;
+}
+.appointment > p{
+    color: #555;
+     margin-bottom: 30px;
+
+}
+.appointment select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+.appointment select:focus {
+    border-color: #0077cc;
+    box-shadow: 0 0 5px rgba(0, 119, 204, 0.3);
+}
+.appointment form{
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+.appointment form div {
+    margin-bottom: 20px;
+}
+.appointment label{
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+.appointment input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.appointment input:focus{
+    outline: none;
+    border-color: #0077cc;
+    box-shadow: 0 0 5px rgba(0,119,204,0.3);
+}
+.appointment button{
+    width: 100%;
+    padding: 12px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.appointment button:hover{
+    background-color: #005fa3;
+}
+.testimonials{
+    text-align: center;
+    padding: 60px 40px;
+}
+.testimonials h2{
+    font-size: 32px;
+    color:#0077cc;
+    margin-bottom: 15px;
+}
+.testimonials > p{
+    color: #555;
+    margin-bottom: 30px;
+}
+.testimonials-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+.testimonial-card{
+    background-color: #f5faff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.testimonial-card h3{
+    color: #0077cc;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.testimonial-card p{
+    color:#555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.contact{
+    text-align: center;
+    padding: 60px 40px;
+}
+.contact h2{
+    font-size: 32px;
+    color: #0077cc;
+    margin-bottom: 15px;
+}
+    .contact > p{
+        color: #555;
+        margin-bottom: 30px;
+    }
+    .contact-container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 30px;
+        margin-top: 30px;
+    }
+    .contact-card{
+        background-color: #f5faff;
+        padding: 30px 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+    .contact-card h3{
+        color:#0077cc;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    .contact-card p{
+        color: #555;
+        font-size: 16px;
+    }
+    .contact-card:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+    .footer{
+        background-color: #003b66;
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+    
+    }
+    .footer h2{
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+    .footer > p{
+        margin-bottom: 20px;
+        color: #ddd;
+    } 
+    .footer-links{
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
+        margin-bottom:25px;
+    }
+    .footer-links a {
+        color: white;
+        text-decoration: none;
+        transition:0.3s;
+    }
+    .footer-links a:hover{
+        color: #66ccff;
+    }
+    .footer .copyright{
+        font-size: 14px;
+        margin-bottom: 0;
+    }
+    /* Tablet Responsive */
+    @media (max-width:800px){
+        .doctors-container{
+            flex-wrap: wrap;
+        }
+        .services-container,
+        .gallery-container,
+        .testimonials-container,
+        .contact-container{
+            grid-template-columns: repeat(2,1fr);
+        
+        }
+    }
+    /* Mobile Responsive */
+@media (max-width: 580px) {
+
+    .services-container,
+    .gallery-container,
+    .testimonials-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .doctors-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .appointment form {
+        padding: 20px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+header nav {
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 15px;
+}
+
+header nav ul {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+header nav ul li {
+    list-style: none;
+}
+header nav ul li a{
+    display: block;
+    text-align: center;
+    white-space:nowrap;
+}
+header nav > a{
+margin: 0 auto;
+}
+}
