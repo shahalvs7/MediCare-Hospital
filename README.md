@@ -30,7 +30,7 @@ MediCare Hospital is a healthcare website designed to provide information about 
 ## 📸 Screenshots
 
 ### Desktop View
-![Desktop Screenshot](screenshots/MediCare-Desktop.png)
+![Desktop Screenshot](screenshots/desktop-medicare.png)
 
 ### Mobile View
 ![Mobile Screenshot](screenshots/MediCare-Mobile.png)
