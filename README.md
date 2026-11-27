@@ -26,15 +26,13 @@ MediCare Hospital is a healthcare website designed to provide information about 
 - Flexbox
 - CSS Grid
 - Media Queries
-
 ## 📸 Screenshots
 
 ### Desktop View
 ![Desktop Screenshot](screenshots/desktop-medicare.png)
 
 ### Mobile View
-![Mobile Screenshot](screenshots/MediCare-Mobile.png)
-
+![Mobile Screenshot](screenshots/mobile-medicare.jpeg)
 ## 📂 Project Structure
 ```text
 MediCare-Hospital/
